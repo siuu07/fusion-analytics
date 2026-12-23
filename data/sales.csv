@@ -1,0 +1,11 @@
+transaction_id,date,product,category,quantity,cost_price,selling_price
+1,2026-12-01,Hinge,Hardware,40,120,180
+2,2026-12-02,Drawer,Hardware,8,2200,3000
+3,2026-12-03,MDF Board,Panels,15,1800,2500
+4,2026-12-04,Handle,Hardware,30,80,140
+5,2026-12-05,Acrylic Panel,Panels,10,2500,3400
+6,2026-12-06,Hinge,Hardware,25,120,180
+7,2026-12-07,Drawer,Hardware,5,2200,3000
+8,2026-12-08,MDF Board,Panels,12,1800,2500
+9,2026-12-09,Handle,Hardware,50,80,140
+10,2026-12-10,Acrylic Panel,Panels,6,2500,3400
